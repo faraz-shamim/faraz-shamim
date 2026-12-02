@@ -1,15 +1,12 @@
-![](Intro.gif)
+### Hi, I'm Faraz 👋
 
-# 💫 About Me:
-💻 Currently learning: Python, R, Javascript, MATLAB , AI, and Machine learning.<br>🔍 Exploring ways to apply technology in medicine to improve patient care and healthcare solutions.<br>🌱 Open to collaborations, especially in healthcare tech projects and AI applications!
+Final-year medical student (MBBS, KIST Medical College, Nepal) and open-source developer. I work where medicine meets code: **medical AI reliability**, **physiological signal processing**, and **research software**.
 
+- 🫁 **[BreathState 2.0](https://github.com/faraz-shamim/BreathState2.0)**: Google Summer of Code 2026 with INCF. A Flutter app for HRV biofeedback with Polar H10 and Vernier respiration sensors ([report](https://gist.github.com/faraz-shamim/70f2ef988ef46655e64f2cfc50cdf2d0))
+- 🩻 **[MedShift](https://github.com/faraz-shamim/medshift-benchmark)**: does calibration of chest X-ray classifiers survive a move to a new hospital? (NIH → CheXpert, VinDr-CXR)
+- 🎵 **Bio-Musical Rhythms**: a computational replication of music-cardiovascular coupling ([live app](https://bio-musical-rhythms-mtbatt2ox6v7pqi2gxun6f.streamlit.app/))
+- 🔧 **Merged contributions** to [OpenMRS](https://github.com/openmrs/openmrs-esm-dispensing-app/pull/627), [PyTensor](https://github.com/pymc-devs/pytensor/pull/1748), and [OpenHands](https://github.com/OpenHands/OpenHands/pull/5004)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+**Tools:** Python · PyTorch · TIMM · SciPy · Dart/Flutter · Rust · Bluetooth LE · DICOM · Docker · GitHub Actions
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/faraz-s-3b7398338" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="faraz-s-3b7398338" height="30" width="40" /></a>
-<a href="https://kaggle.com/mrimperium" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="mrimperium" height="30" width="40" /></a>
-<a href="https://fb.com/mrimperium" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mrimperium" height="30" width="40" /></a>
-</p>
+🌐 [Portfolio](https://farazs.netlify.app) · 💼 [LinkedIn](https://www.linkedin.com/in/faraz-sh/) · 📊 [Kaggle](https://www.kaggle.com/mrimperium)
